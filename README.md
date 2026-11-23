@@ -92,7 +92,7 @@ ARTEX 가 대상에게 보내는 요청은 **네 갈래**다. 갈래마다 UA ·
 
 ## 진행 기록
 
-- **2026-11-24** 정적 분석(위 A · B · C) 완료. api-defense-lab 브랜치 `agent-scenario` 에 반영:
+- **2026-11-24** 정적 분석(위 A · B · C) 완료. api-defense-lab main 에 반영 (커밋 b99b200):
   - `traffic attack agent --variant default|ua-changed|slow` — 위 A 표의 행위를 흉내 낸 합성 트래픽 (ARTEX 코드 미포함)
   - Sigma 룰 2개: `agent_tool_ua` (UA) · `agent_auth_fail_walk` (60초에 401 8회 이상, UA 무관)
   - 엔진 단위 시험 5개 통과: UA 탐지 · 정상 UA 무탐 · 1.1초 간격 순회 탐지 · **9초 간격(slow)은 못 잡음(알려진 한계)** · 정상 401 한 번 무탐
